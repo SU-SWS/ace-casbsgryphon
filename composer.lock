@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d25c602308fcccaff0d5918c05b8d8b5",
+    "content-hash": "a65abac85874eb6472a9c7435b72d003",
     "packages": [
         {
             "name": "acquia/drupal-environment-detector",
@@ -58,7 +58,8 @@
                 "issues": "https://github.com/acquia/drupal-environment-detector/issues",
                 "source": "https://github.com/acquia/drupal-environment-detector/tree/1.8.0"
             },
-            "time": "2026-05-29T11:55:23+00:00"
+            "time": "2026-05-29T11:55:23+00:00",
+            "published-time": "2026-05-29T15:28:13+00:00"
         },
         {
             "name": "algolia/algoliasearch-client-php",
@@ -520,7 +521,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-14T08:57:49+00:00"
+            "time": "2026-12-14T08:57:49+00:00",
+            "published-time": "2026-12-14T08:58:49+00:00"
         },
         {
             "name": "composer/semver",
@@ -1953,7 +1955,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/address"
-            }
+            },
+            "published-time": "2026-11-05T04:26:28+00:00"
         },
         {
             "name": "drupal/admin_toolbar",
@@ -2048,7 +2051,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/admin_toolbar",
                 "issues": "https://www.drupal.org/project/issues/admin_toolbar"
-            }
+            },
+            "published-time": "2026-12-08T22:27:17+00:00"
         },
         {
             "name": "drupal/auto_entitylabel",
@@ -2133,7 +2137,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/auto_entitylabel",
                 "issues": "https://www.drupal.org/project/issues/auto_entitylabel"
-            }
+            },
+            "published-time": "2025-01-05T12:16:05+00:00"
         },
         {
             "name": "drupal/autologout",
@@ -2313,7 +2318,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/better_exposed_filters",
                 "issues": "https://www.drupal.org/project/issues/better_exposed_filters"
-            }
+            },
+            "published-time": "2026-12-11T23:16:55+00:00"
         },
         {
             "name": "drupal/book",
@@ -2376,7 +2382,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/book",
                 "issues": "https://drupal.org/project/issues/book"
-            }
+            },
+            "published-time": "2026-10-09T14:49:28+00:00"
         },
         {
             "name": "drupal/change_labels",
@@ -2427,7 +2434,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/change_labels",
                 "issues": "https://www.drupal.org/project/issues/change_labels"
-            }
+            },
+            "published-time": "2026-12-09T21:09:58+00:00"
         },
         {
             "name": "drupal/chosen",
@@ -2504,7 +2512,8 @@
             "homepage": "https://www.drupal.org/project/chosen",
             "support": {
                 "source": "https://git.drupalcode.org/project/chosen"
-            }
+            },
+            "published-time": "2026-08-05T09:24:16+00:00"
         },
         {
             "name": "drupal/chosen_lib",
@@ -2615,7 +2624,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/ckeditor5_icons",
                 "issues": "https://drupal.org/project/issues/ckeditor5_icons"
-            }
+            },
+            "published-time": "2026-07-05T16:05:07+00:00"
         },
         {
             "name": "drupal/color_field",
@@ -2679,7 +2689,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/color_field",
                 "issues": "https://www.drupal.org/project/issues/color_field"
-            }
+            },
+            "published-time": "2025-03-31T04:06:38+00:00"
         },
         {
             "name": "drupal/colorbox",
@@ -2743,7 +2754,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/colorbox",
                 "issues": "https://www.drupal.org/project/issues/colorbox"
-            }
+            },
+            "published-time": "2026-06-30T23:12:35+00:00"
         },
         {
             "name": "drupal/components",
@@ -2796,7 +2808,8 @@
             "homepage": "https://drupal.org/project/components",
             "support": {
                 "source": "https://git.drupalcode.org/project/components"
-            }
+            },
+            "published-time": "2025-12-04T09:38:09+00:00"
         },
         {
             "name": "drupal/conditional_fields",
@@ -2893,7 +2906,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/conditional_fields",
                 "issues": "https://www.drupal.org/project/issues/conditional_fields"
-            }
+            },
+            "published-time": "2024-12-11T16:12:03+00:00"
         },
         {
             "name": "drupal/config_ignore",
@@ -2959,7 +2973,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/config_ignore",
                 "issues": "http://drupal.org/project/config_ignore"
-            }
+            },
+            "published-time": "2026-04-25T09:36:54+00:00"
         },
         {
             "name": "drupal/config_pages",
@@ -3020,7 +3035,8 @@
             "support": {
                 "source": "http://cgit.drupalcode.org/config_pages",
                 "issues": "http://drupal.org/project/issues/config_pages"
-            }
+            },
+            "published-time": "2026-08-09T13:19:20+00:00"
         },
         {
             "name": "drupal/config_pages_overrides",
@@ -3070,7 +3086,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/config_pages_overrides",
                 "issues": "https://www.drupal.org/project/issues/config_pages_overrides"
-            }
+            },
+            "published-time": "2026-12-08T20:06:28+00:00"
         },
         {
             "name": "drupal/config_readonly",
@@ -3138,7 +3155,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/config_readonly",
                 "issues": "https://www.drupal.org/project/issues/config_readonly"
-            }
+            },
+            "published-time": "2024-07-02T23:37:33+00:00"
         },
         {
             "name": "drupal/config_split",
@@ -3216,7 +3234,8 @@
                 "source": "https://git.drupalcode.org/project/config_split",
                 "issues": "https://www.drupal.org/project/issues/config_split",
                 "slack": "https://drupal.slack.com/archives/C45342CDD"
-            }
+            },
+            "published-time": "2025-02-12T10:27:54+00:00"
         },
         {
             "name": "drupal/confirm_leave",
@@ -3270,7 +3289,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/confirm_leave"
-            }
+            },
+            "published-time": "2026-12-08T20:10:50+00:00"
         },
         {
             "name": "drupal/consumers",
@@ -3413,7 +3433,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/content_lock",
                 "issues": "https://www.drupal.org/project/issues/content_lock"
-            }
+            },
+            "published-time": "2026-06-23T11:37:13+00:00"
         },
         {
             "name": "drupal/core",
@@ -3607,7 +3628,8 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-12-16T17:12:38+00:00"
+            "time": "2026-12-16T17:12:38+00:00",
+            "published-time": "2026-12-16T18:02:01+00:00"
         },
         {
             "name": "drupal/core-composer-scaffold",
@@ -3864,7 +3886,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/cshs",
                 "issues": "https://www.drupal.org/project/issues/cshs"
-            }
+            },
+            "published-time": "2026-10-21T19:03:46+00:00"
         },
         {
             "name": "drupal/ctools",
@@ -4184,7 +4207,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/default_content"
-            }
+            },
+            "published-time": "2026-01-12T22:47:17+00:00"
         },
         {
             "name": "drupal/diff",
@@ -4291,7 +4315,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/diff",
                 "issues": "https://www.drupal.org/project/issues/diff"
-            }
+            },
+            "published-time": "2026-08-11T23:32:27+00:00"
         },
         {
             "name": "drupal/domain_301_redirect",
@@ -4344,7 +4369,8 @@
             "support": {
                 "source": "http://cgit.drupalcode.org/domain_301_redirect",
                 "issues": "http://drupal.org/project/domain_301_redirect"
-            }
+            },
+            "published-time": "2026-12-08T20:14:56+00:00"
         },
         {
             "name": "drupal/dropzonejs",
@@ -4561,17 +4587,17 @@
         },
         {
             "name": "drupal/editoria11y",
-            "version": "3.0.15",
+            "version": "3.0.16",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/editoria11y.git",
-                "reference": "3.0.15"
+                "reference": "3.0.16"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/editoria11y-3.0.15.zip",
-                "reference": "3.0.15",
-                "shasum": "3cebee613586b64dc03dd8f7d26797b7af2d44b5"
+                "url": "https://ftp.drupal.org/files/projects/editoria11y-3.0.16.zip",
+                "reference": "3.0.16",
+                "shasum": "98a589fece07eb6c94d65bcbe67e1bf86c855b17"
             },
             "require": {
                 "drupal/core": "^10.3 || ^11 || ^12"
@@ -4590,8 +4616,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "3.0.15",
-                    "datestamp": "1795352030",
+                    "version": "3.0.16",
+                    "datestamp": "1797532742",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -4633,7 +4659,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/editoria11y",
                 "issues": "https://drupal.org/project/issues/editoria11y"
-            }
+            },
+            "published-time": "2026-12-17T18:38:40+00:00"
         },
         {
             "name": "drupal/element_class_formatter",
@@ -4689,7 +4716,8 @@
             "homepage": "https://www.drupal.org/project/element_class_formatter",
             "support": {
                 "source": "https://git.drupalcode.org/project/element_class_formatter"
-            }
+            },
+            "published-time": "2026-09-29T06:21:33+00:00"
         },
         {
             "name": "drupal/empty_fields",
@@ -4831,7 +4859,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/encrypt"
-            }
+            },
+            "published-time": "2026-12-11T06:57:08+00:00"
         },
         {
             "name": "drupal/entity_reference_revisions",
@@ -5047,7 +5076,8 @@
             "support": {
                 "source": "https://git.drupal.org/project/environment_indicator.git",
                 "issues": "https://www.drupal.org/project/issues/environment_indicator"
-            }
+            },
+            "published-time": "2025-07-23T18:44:46+00:00"
         },
         {
             "name": "drupal/externalauth",
@@ -5164,7 +5194,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/extlink",
                 "issues": "https://www.drupal.org/project/issues/extlink"
-            }
+            },
+            "published-time": "2026-11-18T15:35:12+00:00"
         },
         {
             "name": "drupal/fast404",
@@ -5355,7 +5386,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/fast_404_generator"
-            }
+            },
+            "published-time": "2026-12-08T20:16:30+00:00"
         },
         {
             "name": "drupal/field_encrypt",
@@ -5415,7 +5447,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/field_encrypt"
-            }
+            },
+            "published-time": "2026-12-11T07:26:09+00:00"
         },
         {
             "name": "drupal/field_formatter_class",
@@ -5482,7 +5515,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/field_formatter_class",
                 "issues": "https://www.drupal.org/project/issues/field_formatter_class"
-            }
+            },
+            "published-time": "2026-03-26T06:59:54+00:00"
         },
         {
             "name": "drupal/field_formatter_range",
@@ -5534,7 +5568,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/field_formatter_range"
-            }
+            },
+            "published-time": "2026-11-29T18:07:00+00:00"
         },
         {
             "name": "drupal/field_group",
@@ -5610,7 +5645,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/field_group",
                 "issues": "https://www.drupal.org/project/issues/field_group"
-            }
+            },
+            "published-time": "2026-12-08T09:58:38+00:00"
         },
         {
             "name": "drupal/field_label",
@@ -5660,7 +5696,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/field_label",
                 "issues": "https://www.drupal.org/project/issues/field_label"
-            }
+            },
+            "published-time": "2024-07-31T15:28:30+00:00"
         },
         {
             "name": "drupal/field_permissions",
@@ -5728,7 +5765,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/field_permissions",
                 "issues": "https://www.drupal.org/project/issues/field_permissions"
-            }
+            },
+            "published-time": "2026-12-03T02:42:11+00:00"
         },
         {
             "name": "drupal/field_validation",
@@ -5791,7 +5829,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/field_validation"
-            }
+            },
+            "published-time": "2026-12-08T08:47:53+00:00"
         },
         {
             "name": "drupal/file_mdm",
@@ -5845,7 +5884,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/file_mdm"
-            }
+            },
+            "published-time": "2026-10-31T16:29:03+00:00"
         },
         {
             "name": "drupal/file_mdm_exif",
@@ -5969,7 +6009,8 @@
             "homepage": "https://www.drupal.org/project/flat_taxonomy",
             "support": {
                 "source": "https://git.drupalcode.org/project/flat_taxonomy"
-            }
+            },
+            "published-time": "2026-11-10T10:47:39+00:00"
         },
         {
             "name": "drupal/focal_point",
@@ -6082,7 +6123,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/fontawesome",
                 "issues": "https://drupal.org/project/issues/fontawesome"
-            }
+            },
+            "published-time": "2025-01-21T22:05:55+00:00"
         },
         {
             "name": "drupal/google_analytics",
@@ -6153,7 +6195,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/google_analytics",
                 "issues": "https://www.drupal.org/project/issues/google_analytics"
-            }
+            },
+            "published-time": "2024-12-16T21:36:47+00:00"
         },
         {
             "name": "drupal/google_tag",
@@ -6229,7 +6272,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/google_tag"
-            }
+            },
+            "published-time": "2026-11-17T05:32:36+00:00"
         },
         {
             "name": "drupal/graphql",
@@ -6400,7 +6444,8 @@
             "support": {
                 "source": "http://cgit.drupalcode.org/graphql_compose",
                 "issues": "https://www.drupal.org/project/issues/graphql_compose"
-            }
+            },
+            "published-time": "2026-06-15T21:16:18+00:00"
         },
         {
             "name": "drupal/hook_event_dispatcher",
@@ -6535,7 +6580,8 @@
             "homepage": "https://www.drupal.org/project/image_effects",
             "support": {
                 "source": "https://git.drupalcode.org/project/image_effects"
-            }
+            },
+            "published-time": "2026-11-01T16:09:16+00:00"
         },
         {
             "name": "drupal/imagecache_external",
@@ -6588,7 +6634,8 @@
             "homepage": "https://www.drupal.org/project/imagecache_external",
             "support": {
                 "source": "https://git.drupalcode.org/project/imagecache_external"
-            }
+            },
+            "published-time": "2026-05-10T10:26:37+00:00"
         },
         {
             "name": "drupal/imagemagick",
@@ -6681,7 +6728,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/imagemagick"
-            }
+            },
+            "published-time": "2026-11-01T19:29:31+00:00"
         },
         {
             "name": "drupal/inline_entity_form",
@@ -6937,7 +6985,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/jquery_ui_draggable"
-            }
+            },
+            "published-time": "2024-05-29T20:44:44+00:00"
         },
         {
             "name": "drupal/js_cookie",
@@ -6997,7 +7046,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/js_cookie"
-            }
+            },
+            "published-time": "2026-11-19T18:28:16+00:00"
         },
         {
             "name": "drupal/jsonapi_extras",
@@ -7063,7 +7113,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/jsonapi_extras"
-            }
+            },
+            "published-time": "2025-12-19T08:53:45+00:00"
         },
         {
             "name": "drupal/jsonapi_hypermedia",
@@ -7136,7 +7187,8 @@
             "homepage": "https://www.drupal.org/project/jsonapi_hypermedia",
             "support": {
                 "source": "https://git.drupalcode.org/project/jsonapi_hypermedia"
-            }
+            },
+            "published-time": "2024-07-27T02:57:48+00:00"
         },
         {
             "name": "drupal/jsonapi_image_styles",
@@ -7202,7 +7254,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/jsonapi_image_styles",
                 "issues": "https://www.drupal.org/project/issues/jsonapi_image_styles"
-            }
+            },
+            "published-time": "2024-09-24T14:48:32+00:00"
         },
         {
             "name": "drupal/jsonapi_menu_items",
@@ -7268,7 +7321,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/jsonapi_menu_items"
-            }
+            },
+            "published-time": "2026-11-26T21:32:11+00:00"
         },
         {
             "name": "drupal/jsonapi_resources",
@@ -7393,7 +7447,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/jsonapi_search_api",
                 "issues": "https://www.drupal.org/project/issues/jsonapi_search_api"
-            }
+            },
+            "published-time": "2026-12-16T18:53:08+00:00"
         },
         {
             "name": "drupal/jsonapi_views",
@@ -7446,7 +7501,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/jsonapi_views"
-            }
+            },
+            "published-time": "2023-02-10T03:12:52+00:00"
         },
         {
             "name": "drupal/key",
@@ -7521,7 +7577,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/key",
                 "issues": "http://drupal.org/project/key"
-            }
+            },
+            "published-time": "2026-11-03T06:20:41+00:00"
         },
         {
             "name": "drupal/layout_builder_modal",
@@ -7592,7 +7649,8 @@
             "support": {
                 "source": "http://cgit.drupalcode.org/layout_builder_modal",
                 "issues": "https://www.drupal.org/project/issues/layout_builder_modal"
-            }
+            },
+            "published-time": "2024-10-17T05:12:34+00:00"
         },
         {
             "name": "drupal/layout_builder_restrictions",
@@ -7656,7 +7714,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/layout_builder_restrictions",
                 "issues": "https://www.drupal.org/project/issues/layout_builder_restrictions"
-            }
+            },
+            "published-time": "2026-12-01T16:44:23+00:00"
         },
         {
             "name": "drupal/layout_library",
@@ -7721,7 +7780,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/layout_library",
                 "issues": "http://drupal.org/project/issues/layout_library"
-            }
+            },
+            "published-time": "2026-06-22T22:50:58+00:00"
         },
         {
             "name": "drupal/layout_paragraphs",
@@ -7788,7 +7848,8 @@
             "support": {
                 "source": "http://cgit.drupalcode.org/layout_paragraphs",
                 "issues": "https://www.drupal.org/project/issues/layout_paragraphs"
-            }
+            },
+            "published-time": "2026-10-09T19:55:13+00:00"
         },
         {
             "name": "drupal/link_title_formatter",
@@ -7840,7 +7901,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/link_title_formatter"
-            }
+            },
+            "published-time": "2026-12-08T20:17:37+00:00"
         },
         {
             "name": "drupal/linkit",
@@ -7907,7 +7969,8 @@
             "support": {
                 "source": "http://cgit.drupalcode.org/linkit",
                 "issues": "http://drupal.org/project/linkit"
-            }
+            },
+            "published-time": "2026-11-20T21:17:35+00:00"
         },
         {
             "name": "drupal/markup",
@@ -7979,7 +8042,8 @@
             "homepage": "https://www.drupal.org/project/markup",
             "support": {
                 "source": "https://git.drupalcode.org/project/markup"
-            }
+            },
+            "published-time": "2024-12-11T11:18:17+00:00"
         },
         {
             "name": "drupal/mathjax",
@@ -8035,7 +8099,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/mathjax"
-            }
+            },
+            "published-time": "2026-12-09T21:02:45+00:00"
         },
         {
             "name": "drupal/maxlength",
@@ -8111,7 +8176,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/maxlength",
                 "issues": "https://www.drupal.org/project/issues/maxlength"
-            }
+            },
+            "published-time": "2026-10-21T16:56:31+00:00"
         },
         {
             "name": "drupal/menu_admin_per_menu",
@@ -8172,7 +8238,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/menu_admin_per_menu",
                 "issues": "https://drupal.org/project/issues/menu_admin_per_menu"
-            }
+            },
+            "published-time": "2026-11-25T14:54:57+00:00"
         },
         {
             "name": "drupal/menu_block",
@@ -8236,7 +8303,8 @@
             "homepage": "https://www.drupal.org/project/menu_block",
             "support": {
                 "source": "https://git.drupalcode.org/project/menu_block"
-            }
+            },
+            "published-time": "2025-02-27T02:47:25+00:00"
         },
         {
             "name": "drupal/menu_link",
@@ -8410,7 +8478,8 @@
             "homepage": "https://www.drupal.org/project/menu_link_weight",
             "support": {
                 "source": "https://git.drupalcode.org/project/menu_link_weight"
-            }
+            },
+            "published-time": "2026-10-23T08:57:58+00:00"
         },
         {
             "name": "drupal/metatag",
@@ -8488,7 +8557,8 @@
                 "source": "https://git.drupalcode.org/project/metatag",
                 "issues": "https://www.drupal.org/project/issues/metatag",
                 "docs": "https://www.drupal.org/docs/8/modules/metatag"
-            }
+            },
+            "published-time": "2026-12-01T11:49:14+00:00"
         },
         {
             "name": "drupal/migrate_file",
@@ -8536,7 +8606,8 @@
             "support": {
                 "source": "http://cgit.drupalcode.org/migrate_file",
                 "issues": "https://www.drupal.org/project/issues/migrate_file"
-            }
+            },
+            "published-time": "2024-11-22T23:55:25+00:00"
         },
         {
             "name": "drupal/migrate_plus",
@@ -8768,7 +8839,8 @@
             "homepage": "https://www.drupal.org/project/mysql57",
             "support": {
                 "source": "https://git.drupalcode.org/project/mysql57"
-            }
+            },
+            "published-time": "2024-08-02T20:44:51+00:00"
         },
         {
             "name": "drupal/name",
@@ -8851,7 +8923,8 @@
             "support": {
                 "source": "http://cgit.drupalcode.org/name",
                 "issues": "https://www.drupal.org/project/issues/name"
-            }
+            },
+            "published-time": "2026-11-03T19:03:28+00:00"
         },
         {
             "name": "drupal/next",
@@ -8936,7 +9009,8 @@
             "homepage": "http://drupal.org/project/next",
             "support": {
                 "source": "https://git.drupalcode.org/project/next"
-            }
+            },
+            "published-time": "2026-03-13T20:52:43+00:00"
         },
         {
             "name": "drupal/nobots",
@@ -8992,7 +9066,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/nobots"
-            }
+            },
+            "published-time": "2026-12-08T20:18:42+00:00"
         },
         {
             "name": "drupal/node_revision_delete",
@@ -9079,7 +9154,8 @@
             "support": {
                 "source": "http://cgit.drupalcode.org/node_revision_delete",
                 "issues": "https://www.drupal.org/project/issues/node_revision_delete"
-            }
+            },
+            "published-time": "2026-04-24T08:34:39+00:00"
         },
         {
             "name": "drupal/nouislider_js",
@@ -9244,7 +9320,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/paragraphs"
-            }
+            },
+            "published-time": "2026-08-05T05:31:41+00:00"
         },
         {
             "name": "drupal/paragraphs_edit",
@@ -9312,7 +9389,8 @@
             "homepage": "https://www.drupal.org/project/paragraphs_edit",
             "support": {
                 "source": "https://git.drupalcode.org/project/paragraphs_edit"
-            }
+            },
+            "published-time": "2026-11-11T08:24:31+00:00"
         },
         {
             "name": "drupal/path_redirect_import",
@@ -9382,7 +9460,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/path_redirect_import",
                 "issues": "https://www.drupal.org/project/issues/path_redirect_import"
-            }
+            },
+            "published-time": "2025-07-14T10:09:22+00:00"
         },
         {
             "name": "drupal/pathauto",
@@ -9456,7 +9535,8 @@
                 "source": "https://cgit.drupalcode.org/pathauto",
                 "issues": "https://www.drupal.org/project/issues/pathauto",
                 "documentation": "https://www.drupal.org/docs/8/modules/pathauto"
-            }
+            },
+            "published-time": "2026-11-08T11:51:31+00:00"
         },
         {
             "name": "drupal/pdb",
@@ -9520,7 +9600,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/pdb"
-            }
+            },
+            "published-time": "2026-01-06T18:13:42+00:00"
         },
         {
             "name": "drupal/pdf_api",
@@ -9636,7 +9717,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/printable",
                 "issues": "https://www.drupal.org/project/issues/printable"
-            }
+            },
+            "published-time": "2025-08-07T01:33:23+00:00"
         },
         {
             "name": "drupal/purge",
@@ -9918,7 +10000,8 @@
             "homepage": "https://www.drupal.org/project/rabbit_hole",
             "support": {
                 "source": "https://git.drupalcode.org/project/rabbit_hole"
-            }
+            },
+            "published-time": "2026-10-21T17:34:25+00:00"
         },
         {
             "name": "drupal/rat",
@@ -10073,7 +10156,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/real_aes"
-            }
+            },
+            "published-time": "2026-12-10T08:55:50+00:00"
         },
         {
             "name": "drupal/redirect",
@@ -10133,7 +10217,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/redirect"
-            }
+            },
+            "published-time": "2026-04-24T05:02:35+00:00"
         },
         {
             "name": "drupal/responsive_tables_filter",
@@ -10213,7 +10298,8 @@
             "homepage": "https://www.drupal.org/project/responsive_tables_filter",
             "support": {
                 "source": "https://git.drupalcode.org/project/responsive_tables_filter"
-            }
+            },
+            "published-time": "2026-06-08T22:35:27+00:00"
         },
         {
             "name": "drupal/role_delegation",
@@ -10275,7 +10361,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/role_delegation",
                 "issues": "http://drupal.org/project/role_delegation"
-            }
+            },
+            "published-time": "2026-11-25T12:53:45+00:00"
         },
         {
             "name": "drupal/samlauth",
@@ -10425,7 +10512,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/scheduler",
                 "issues": "https://www.drupal.org/project/issues/scheduler"
-            }
+            },
+            "published-time": "2026-11-03T20:01:07+00:00"
         },
         {
             "name": "drupal/schema_metatag",
@@ -10508,7 +10596,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/schema_metatag",
                 "issues": "https://www.drupal.org/project/issues/schema_metatag"
-            }
+            },
+            "published-time": "2026-10-06T13:43:49+00:00"
         },
         {
             "name": "drupal/search_api",
@@ -10584,7 +10673,8 @@
                 "source": "https://git.drupalcode.org/project/search_api",
                 "issues": "https://www.drupal.org/project/issues/search_api",
                 "irc": "irc://irc.freenode.org/drupal-search-api"
-            }
+            },
+            "published-time": "2026-12-08T18:10:57+00:00"
         },
         {
             "name": "drupal/search_api_algolia",
@@ -10663,7 +10753,8 @@
             "support": {
                 "source": "https://git.drupal.org/project/search_api_algolia.git",
                 "issues": "https://www.drupal.org/project/issues/search_api_algolia"
-            }
+            },
+            "published-time": "2026-08-13T18:13:25+00:00"
         },
         {
             "name": "drupal/search_api_exclude_entity",
@@ -10719,7 +10810,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/search_api_exclude_entity",
                 "issues": "https://www.drupal.org/project/issues/search_api_exclude_entity"
-            }
+            },
+            "published-time": "2026-07-08T15:04:30+00:00"
         },
         {
             "name": "drupal/search_autocomplete",
@@ -10763,7 +10855,8 @@
             "homepage": "https://www.drupal.org/project/search_autocomplete",
             "support": {
                 "source": "https://git.drupalcode.org/project/search_autocomplete"
-            }
+            },
+            "published-time": "2025-04-04T09:05:54+00:00"
         },
         {
             "name": "drupal/seckit",
@@ -10828,7 +10921,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/seckit",
                 "issues": "http://drupal.org/project/issues/seckit"
-            }
+            },
+            "published-time": "2024-09-11T09:54:18+00:00"
         },
         {
             "name": "drupal/shield",
@@ -10902,7 +10996,8 @@
             "homepage": "https://www.drupal.org/project/shield",
             "support": {
                 "source": "https://git.drupalcode.org/project/shield"
-            }
+            },
+            "published-time": "2026-11-03T21:39:44+00:00"
         },
         {
             "name": "drupal/shs",
@@ -10969,7 +11064,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/shs"
-            }
+            },
+            "published-time": "2026-12-15T05:05:55+00:00"
         },
         {
             "name": "drupal/simple_block",
@@ -11034,7 +11130,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/simple_block",
                 "issues": "https://www.drupal.org/project/issues/simple_block"
-            }
+            },
+            "published-time": "2024-08-07T08:37:25+00:00"
         },
         {
             "name": "drupal/simple_oauth",
@@ -11107,7 +11204,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/simple_oauth"
-            }
+            },
+            "published-time": "2026-11-25T14:03:09+00:00"
         },
         {
             "name": "drupal/single_content_sync",
@@ -11184,7 +11282,8 @@
             "support": {
                 "source": "https://cgit.drupalcode.org/single_content_sync",
                 "issues": "https://drupal.org/project/issues/single_content_sync"
-            }
+            },
+            "published-time": "2026-10-27T13:59:23+00:00"
         },
         {
             "name": "drupal/smart_date",
@@ -11256,7 +11355,8 @@
                 "source": "https://git.drupalcode.org/project/smart_date",
                 "issues": "https://www.drupal.org/project/issues/smart_date",
                 "documentation": "https://www.drupal.org/docs/contributed-modules/smart-date"
-            }
+            },
+            "published-time": "2026-11-04T18:40:08+00:00"
         },
         {
             "name": "drupal/smart_trim",
@@ -11325,7 +11425,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/smart_trim",
                 "issues": "https://drupal.org/project/issues/smart_trim"
-            }
+            },
+            "published-time": "2026-11-11T15:55:39+00:00"
         },
         {
             "name": "drupal/sophron",
@@ -11424,7 +11525,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/stable9",
                 "issues": "https://drupal.org/project/issues/stable9"
-            }
+            },
+            "published-time": "2026-10-16T14:55:28+00:00"
         },
         {
             "name": "drupal/stage_file_proxy",
@@ -11508,7 +11610,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/stage_file_proxy"
-            }
+            },
+            "published-time": "2026-11-03T15:55:04+00:00"
         },
         {
             "name": "drupal/subrequests",
@@ -11630,7 +11733,8 @@
             "homepage": "https://www.drupal.org/project/taxonomy_entity_index",
             "support": {
                 "source": "https://git.drupalcode.org/project/taxonomy_entity_index"
-            }
+            },
+            "published-time": "2025-01-21T21:47:03+00:00"
         },
         {
             "name": "drupal/taxonomy_menu",
@@ -11710,7 +11814,8 @@
             "support": {
                 "source": "http://cgit.drupalcode.org/taxonomy_menu",
                 "issues": "http://drupal.org/project/taxonomy_menu"
-            }
+            },
+            "published-time": "2026-10-08T21:33:37+00:00"
         },
         {
             "name": "drupal/token",
@@ -11839,7 +11944,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/token_or"
-            }
+            },
+            "published-time": "2026-12-09T15:30:11+00:00"
         },
         {
             "name": "drupal/trash",
@@ -11902,7 +12008,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/trash"
-            }
+            },
+            "published-time": "2026-12-04T18:22:46+00:00"
         },
         {
             "name": "drupal/twig_tweak",
@@ -11970,7 +12077,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/twig_tweak",
                 "issues": "https://www.drupal.org/project/issues/twig_tweak"
-            }
+            },
+            "published-time": "2026-04-21T14:30:12+00:00"
         },
         {
             "name": "drupal/typed_data",
@@ -12109,7 +12217,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/ui_patterns"
-            }
+            },
+            "published-time": "2026-12-14T15:35:22+00:00"
         },
         {
             "name": "drupal/ui_patterns_ds",
@@ -12305,7 +12414,8 @@
             "homepage": "https://www.drupal.org/project/ultimate_cron",
             "support": {
                 "source": "https://git.drupalcode.org/project/ultimate_cron"
-            }
+            },
+            "published-time": "2026-10-29T21:19:04+00:00"
         },
         {
             "name": "drupal/view_unpublished",
@@ -12357,7 +12467,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/view_unpublished"
-            }
+            },
+            "published-time": "2026-11-22T18:20:45+00:00"
         },
         {
             "name": "drupal/viewfield",
@@ -12414,7 +12525,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/viewfield",
                 "issues": "https://www.drupal.org/project/issues/viewfield"
-            }
+            },
+            "published-time": "2024-11-26T19:17:39+00:00"
         },
         {
             "name": "drupal/views_argument_token",
@@ -12488,7 +12600,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/views_argument_token",
                 "issues": "https://www.drupal.org/project/issues/views_argument_token"
-            }
+            },
+            "published-time": "2026-06-17T07:35:25+00:00"
         },
         {
             "name": "drupal/views_block_filter_block",
@@ -12561,7 +12674,8 @@
             "homepage": "https://www.drupal.org/project/views_block_filter_block",
             "support": {
                 "source": "https://git.drupalcode.org/project/views_block_filter_block"
-            }
+            },
+            "published-time": "2026-10-09T08:58:23+00:00"
         },
         {
             "name": "drupal/views_bulk_edit",
@@ -12634,7 +12748,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/views_bulk_edit",
                 "issues": "https://www.drupal.org/project/issues/views_bulk_edit?version=8.x"
-            }
+            },
+            "published-time": "2026-01-26T12:13:31+00:00"
         },
         {
             "name": "drupal/views_bulk_operations",
@@ -12758,7 +12873,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/views_contextual_filters_or"
-            }
+            },
+            "published-time": "2026-12-07T19:28:50+00:00"
         },
         {
             "name": "drupal/views_custom_cache_tag",
@@ -12802,7 +12918,8 @@
             "homepage": "https://www.drupal.org/project/views_custom_cache_tag",
             "support": {
                 "source": "https://git.drupalcode.org/project/views_custom_cache_tag"
-            }
+            },
+            "published-time": "2026-03-03T21:08:49+00:00"
         },
         {
             "name": "drupal/views_infinite_scroll",
@@ -12874,7 +12991,8 @@
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/views_infinite_scroll"
-            }
+            },
+            "published-time": "2026-11-13T13:43:44+00:00"
         },
         {
             "name": "drupal/views_taxonomy_term_name_depth",
@@ -12931,7 +13049,8 @@
             "homepage": "https://www.drupal.org/project/views_taxonomy_term_name_depth",
             "support": {
                 "source": "https://git.drupalcode.org/project/views_taxonomy_term_name_depth"
-            }
+            },
+            "published-time": "2025-07-19T23:03:07+00:00"
         },
         {
             "name": "drupal/webp",
@@ -12990,7 +13109,8 @@
             "support": {
                 "source": "http://cgit.drupalcode.org/webp",
                 "issues": "https://www.drupal.org/project/issues/webp"
-            }
+            },
+            "published-time": "2024-04-15T08:35:06+00:00"
         },
         {
             "name": "drupal/xmlsitemap",
@@ -13089,7 +13209,8 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/xmlsitemap",
                 "issues": "http://drupal.org/project/issues/xmlsitemap"
-            }
+            },
+            "published-time": "2025-04-25T19:59:16+00:00"
         },
         {
             "name": "drush/drush",
@@ -14727,7 +14848,8 @@
                 "issues": "https://github.com/thephpleague/oauth2-client/issues",
                 "source": "https://github.com/thephpleague/oauth2-client/tree/2.9.1"
             },
-            "time": "2026-09-16T13:14:31+00:00"
+            "time": "2026-09-16T13:14:31+00:00",
+            "published-time": "2026-09-16T13:15:51+00:00"
         },
         {
             "name": "league/oauth2-server",
@@ -17574,7 +17696,8 @@
                 "issues": "https://github.com/seboettg/citeproc-php/issues",
                 "source": "https://github.com/pkp/citeproc-php/tree/v2.4.1"
             },
-            "time": "2022-05-08T11:29:02+00:00"
+            "time": "2022-05-08T11:29:02+00:00",
+            "published-time": "2022-05-08T11:30:11+00:00"
         },
         {
             "name": "seboettg/collection",
@@ -17842,7 +17965,8 @@
                 "issues": "https://github.com/SU-SWS/ckeditor5_plugins/issues",
                 "source": "https://github.com/SU-SWS/ckeditor5_plugins/tree/1.0.4"
             },
-            "time": "2026-07-06T18:41:21+00:00"
+            "time": "2026-07-06T18:41:21+00:00",
+            "published-time": "2026-07-06T18:41:39+00:00"
         },
         {
             "name": "su-sws/colorbox",
@@ -17888,7 +18012,8 @@
                 "issues": "https://github.com/TurbojetTechnologies/colorbox/issues",
                 "source": "https://github.com/SU-SWS/colorbox"
             },
-            "time": "2026-12-08T23:32:26+00:00"
+            "time": "2026-12-08T23:32:26+00:00",
+            "published-time": "2026-12-08T23:38:04+00:00"
         },
         {
             "name": "su-sws/drupal-patches",
@@ -18000,7 +18125,8 @@
                 "issues": "https://github.com/SU-SWS/drupal-patches/issues",
                 "source": "https://github.com/SU-SWS/drupal-patches/tree/11.2.13"
             },
-            "time": "2026-12-14T21:31:40+00:00"
+            "time": "2026-12-14T21:31:40+00:00",
+            "published-time": "2026-12-14T21:31:58+00:00"
         },
         {
             "name": "su-sws/paranoia",
@@ -18032,7 +18158,8 @@
                 "issues": "https://github.com/SU-SWS/drupal-paranoia/issues",
                 "source": "https://github.com/SU-SWS/drupal-paranoia/tree/1.0.0-rc2"
             },
-            "time": "2025-08-01T21:04:07+00:00"
+            "time": "2025-08-01T21:04:07+00:00",
+            "published-time": "2025-08-01T21:05:58+00:00"
         },
         {
             "name": "su-sws/react_paragraphs",
@@ -18067,7 +18194,8 @@
             "support": {
                 "source": "https://github.com/SU-SWS/react_paragraphs/tree/8.3.1"
             },
-            "time": "2026-12-14T22:41:29+00:00"
+            "time": "2026-12-14T22:41:29+00:00",
+            "published-time": "2026-12-14T22:41:48+00:00"
         },
         {
             "name": "su-sws/stanford_actions",
@@ -18102,7 +18230,8 @@
                 "issues": "https://github.com/SU-SWS/stanford_actions/issues",
                 "source": "https://github.com/SU-SWS/stanford_actions/tree/8.4.0"
             },
-            "time": "2026-09-24T18:52:45+00:00"
+            "time": "2026-09-24T18:52:45+00:00",
+            "published-time": "2026-09-24T18:53:02+00:00"
         },
         {
             "name": "su-sws/stanford_fields",
@@ -18216,7 +18345,8 @@
             "support": {
                 "source": "https://github.com/SU-SWS/stanford_media/tree/11.5.7"
             },
-            "time": "2026-12-14T22:39:08+00:00"
+            "time": "2026-12-14T22:39:08+00:00",
+            "published-time": "2026-12-14T22:39:23+00:00"
         },
         {
             "name": "su-sws/stanford_migrate",
@@ -18271,7 +18401,8 @@
                 "issues": "https://github.com/SU-SWS/stanford_migrate/issues",
                 "source": "https://github.com/SU-SWS/stanford_migrate/tree/9.4.2"
             },
-            "time": "2026-12-14T22:35:24+00:00"
+            "time": "2026-12-14T22:35:24+00:00",
+            "published-time": "2026-12-14T22:35:41+00:00"
         },
         {
             "name": "su-sws/stanford_profile_helper",
@@ -18387,7 +18518,8 @@
             "support": {
                 "source": "https://github.com/SU-SWS/stanford_profile_helper/tree/11.2.1"
             },
-            "time": "2026-12-14T21:16:14+00:00"
+            "time": "2026-12-14T21:16:14+00:00",
+            "published-time": "2026-12-14T21:16:30+00:00"
         },
         {
             "name": "su-sws/stanford_samlauth",
@@ -18430,7 +18562,8 @@
                 "issues": "https://github.com/SU-SWS/stanford_samlauth/issues",
                 "source": "https://github.com/SU-SWS/stanford_samlauth/tree/2.2.3"
             },
-            "time": "2026-12-14T22:40:53+00:00"
+            "time": "2026-12-14T22:40:53+00:00",
+            "published-time": "2026-12-14T22:41:09+00:00"
         },
         {
             "name": "su-sws/sws-drush-commands",
@@ -28874,5 +29007,5 @@
         "ext-imagick": "*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
