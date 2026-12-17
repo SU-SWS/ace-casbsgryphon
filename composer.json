@@ -210,13 +210,8 @@
             "drush -y sql:sync @default.prod @default.local"
         ],
         "pull-profile": [
-            "rm -rf docroot/profiles/custom/stanford_profile",
-            "git checkout docroot/profiles/custom/stanford_profile",
-            "git remote add stanford_profile git@github.com:SU-SWS/stanford_profile.git || true",
-            "git subtree pull --prefix=docroot/profiles/custom/stanford_profile --squash stanford_profile tags/13.0.12 || true",
-            "git checkout --ours docroot/profiles/custom/stanford_profile/composer.json",
-            "git checkout --ours docroot/profiles/custom/stanford_profile/stanford_profile.info.yml",
-            "git add docroot/profiles/custom/stanford_profile/composer.json docroot/profiles/custom/stanford_profile/stanford_profile.info.yml"
+            "Composer\\Config::disableProcessTimeout",
+            "scripts/pull-profile.sh"
         ]
     },
     "autoload": {

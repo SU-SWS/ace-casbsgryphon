@@ -63,7 +63,8 @@ hook steps). Keep the **CASBS-specific root deltas**:
 - the `config_readonly` patch (JSON:API config pages)
 - the `conflict` pins: `drupal/jsonapi_views` and `su-sws/drupal-patches`
   (the `drupal/readonly_field_widget` pin was removed in SWSDEVOPS-347)
-- the `sync-casbs`, `sync-db` and `pull-profile` scripts
+- the `sync-casbs`, `sync-db` and `pull-profile` scripts (`pull-profile` runs
+  `scripts/pull-profile.sh`)
 - the `Drupal\CasbsDrush\` autoload (`drush/casbs/src`)
 
 Throughout this doc, `OLD` is the profile tag the subtree is on now and `NEW`
@@ -100,20 +101,11 @@ destroys that commit.** That is what happened with PR #99: history pointed at
 
 ### Steps
 
-1. Update the tag in the `pull-profile` script in root `composer.json`. Always
-   pin to a **tag**, never to a branch. Older versions of this script pulled the
-   `12.x` branch.
+`scripts/pull-profile.sh` does this whole path (`composer pull-profile <tag>`
+calls the same script).
 
-   ```json
-   "git subtree pull --prefix=docroot/profiles/custom/stanford_profile --squash stanford_profile tags/<NEW> || true",
-   ```
-
-   If SSH to GitHub fails, point the remote at HTTPS:
-   `git remote set-url stanford_profile https://github.com/SU-SWS/stanford_profile.git`.
-
-2. Get a clean **tracked** tree. `pull-profile` runs `rm -rf` on the profile
-   directory, and `subtree pull` refuses to run on a dirty tree. Commit your
-   work, or stash only the paths you need to:
+1. Get a clean **tracked** tree. The script refuses to run otherwise. Commit
+   your work, or stash only the paths you need to:
 
    ```bash
    git status
@@ -124,35 +116,43 @@ destroys that commit.** That is what happened with PR #99: history pointed at
    as `.claude/`. Never use `git stash --all`; it also stashes ignored files:
    `local.settings.php`, `local.drush.yml`, `keys/`.
 
-3. Run it:
+2. Run it with the target tag. Running on the host is simplest: the script
+   only needs `git`, and commits use your host git identity:
 
    ```bash
-   lando composer pull-profile
+   scripts/pull-profile.sh "$NEW"
+   # or: lando composer pull-profile "$NEW"
    ```
 
-   The script removes and restores the profile directory, adds the remote, and
-   runs a squashed subtree pull of the tag. Then it runs
-   `git checkout --ours` on the profile `composer.json` and
-   `stanford_profile.info.yml`.
+   The script:
 
-4. **Check those two files.** The `--ours` lines only take effect when those
-   files *conflict*, and then they silently keep the **CASBS (old)** copy. On a
-   major upgrade that leaves old dependency constraints and the old profile
-   version in place. After any pull, both files must match upstream's copy at
-   `NEW`, with exactly one CASBS change re-applied:
+   - accepts only `X.Y.Z` tags, never branches
+   - fetches over public HTTPS, so no SSH key is needed (override the URL with
+     `PROFILE_REPO=...`)
+   - exits without changes if the subtree is already at the tag
+   - **stops and tells you to use Path B** if the recorded split isn't an
+     ancestor of the tag, or if the metadata is stale (the `version:` in
+     `stanford_profile.info.yml` doesn't match the version at the recorded
+     split)
+   - runs `git subtree pull --squash`, then checks that the new
+     `git-subtree-split` equals the tag's commit
+   - replaces the profile `composer.json` and `stanford_profile.info.yml` with
+     upstream's copies at the tag, then re-applies the pins in `COMPOSER_PINS`
+     (currently `drupal/jsonapi_views ~1.1.0`)
+   - prints the profile `composer.json` diff against upstream. Only the pins
+     should show.
 
-   ```bash
-   P=docroot/profiles/custom/stanford_profile
-   for f in composer.json stanford_profile.info.yml; do
-     gh api "repos/SU-SWS/stanford_profile/contents/$f?ref=$NEW" --jq .content \
-       | base64 -d | diff - "$P/$f"
-   done
-   # Expected diff: composer.json only, "drupal/jsonapi_views": "~1.1.0"
-   ```
+3. If the merge was clean, the script commits the merge, plus a commit that
+   re-applies the pins when one is needed. If there are conflicts, it lists
+   them and exits non-zero with the merge still in progress. Resolve them
+   using the [drift appendix](#appendix-known-casbs-drift-inside-the-subtree),
+   then `git add <files> && git commit --no-edit`.
 
-5. Resolve any remaining conflicts using the
-   [drift appendix](#appendix-known-casbs-drift-inside-the-subtree). Then
-   continue with [sections 5 to 8](#5-root-composer-and-dependencies).
+   To start over: `git merge --abort`.
+
+4. Continue with [sections 5 to 8](#5-root-composer-and-dependencies). If
+   upstream drops a pinned package, the script stops; update `COMPOSER_PINS`
+   in the script.
 
 ## 4. Path B: major update or stale subtree metadata
 
@@ -219,9 +219,9 @@ git merge-file -p "$P/$f" "$W/$OLD/$f" "$W/$NEW/$f" > "$W/merged" ; echo "confli
 cp "$W/merged" "$P/$f"
 ```
 
-Afterwards, apply [step 4 of Path A](#3-path-a-standard-minorpatch-update)
-(profile `composer.json` / `info.yml` equal upstream plus the `jsonapi_views`
-pin), and `diff -rq` again against `$W/$NEW` to confirm that only the expected
+Afterwards, make the profile `composer.json` / `info.yml` equal upstream's copy
+at `NEW`, plus the `COMPOSER_PINS` in `scripts/pull-profile.sh` (currently the
+`jsonapi_views` pin), and `diff -rq` again against `$W/$NEW` to confirm that only the expected
 drift is left.
 
 ### 4.4 Re-anchor the subtree metadata
@@ -239,7 +239,7 @@ git ls-remote https://github.com/SU-SWS/stanford_profile.git "refs/tags/$NEW" "r
 
 Your tree already contains the merged result, so this merge should change no
 files, or very few. If it does report conflicts, resolve them in favour of the
-committed working tree. Also update the `pull-profile` tag to `NEW`.
+committed working tree. After this, the next update can use Path A.
 
 ## 5. Root composer and dependencies
 
@@ -390,16 +390,16 @@ render, and imports run.
 
 | Symptom | Fix |
 |---|---|
-| `working tree has modifications. Cannot add.` | Commit, or `git stash push -- <paths>`, then rerun |
+| `pull-profile: tracked files have uncommitted changes` | Commit, or `git stash push -- <paths>`, then rerun |
+| `pull-profile: ... Use Path B` | The subtree metadata is stale, or the tag isn't a descendant of the recorded split. Follow Path B |
 | Subtree pull produces huge or nonsensical conflicts | The metadata is stale (squash-merged earlier). Use Path B, then re-anchor |
-| Profile `composer.json`/`info.yml` still show the old version | The `--ours` lines kept the CASBS copy. Replace them with upstream's at `NEW` plus the `jsonapi_views` pin |
 | `Could not apply patch` | The patch was merged upstream or has drifted. Update or drop the entry in `extra.patches` |
 | `cr` fatals right after the upgrade | Run `updb` first (the `UpgradeWorkaroundCommands` pre-`updatedb` hook handles graphql 5) |
 | `cim` fails on missing plugin/layout | Split config depends on a removed module. Convert it in `split/casbs/`, and check stored LB overrides |
 | A removed permission comes back after `cim` | Remove it from the `config_split.patch.user.role.*` file too |
 | CASBS styles are missing | Rebuild the theme. Check `customizations/index` import and `.casbs-*` in `dist/css/theme.css` |
 | Wrong site responds in Lando | Another checkout also uses Lando name `casbs`. Run `docker ps --format '{{.Names}} {{.Label "io.lando.src"}}'` |
-| `git fetch`/`subtree` over SSH fails | Use the HTTPS URL |
+| `git fetch`/`subtree` over SSH fails | Use the HTTPS URL (`pull-profile.sh` already does) |
 | Composer timeout | For scripts such as `sync-casbs`, use `lando composer run-script --timeout=0 <script>`. Otherwise set `"process-timeout": 0` in the root `composer.json` `config` |
 
 Debug config with:
