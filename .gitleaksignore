@@ -1,0 +1,11 @@
+# Findings that gitleaks should not report, one fingerprint per line.
+#
+# Only add a fingerprint here once the credential has been rotated or confirmed
+# to be a false positive, and note why. Fingerprints are printed in the scan
+# output as <commit>:<file>:<rule>:<line>.
+
+# Lando's local database login (drupal/drupal, from .lando.yml) in the README's
+# SIMPLETEST_DB examples. Not a real credential.
+bb7b23960416a336ac1d1927cbc67d73b67dbabc:README.md:url-embedded-credentials:154
+bb7b23960416a336ac1d1927cbc67d73b67dbabc:README.md:url-embedded-credentials:166
+bb7b23960416a336ac1d1927cbc67d73b67dbabc:README.md:url-embedded-credentials:220

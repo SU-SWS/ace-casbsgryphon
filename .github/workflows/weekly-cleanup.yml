@@ -2,68 +2,50 @@ name: Clean Databases & Git
 on:
   schedule:
     - cron: "0 9 * * 0"
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  ACQUIA_API_KEY: ${{ secrets.ACQUIA_API_KEY }}
+  ACQUIA_API_SECRET: ${{ secrets.ACQUIA_API_SECRET }}
+  # The Acquia application to clean up (command.sws.options.app-id in
+  # drush/drush.yml).
+  APP_IDS: >-
+    f195d4d2-7ed4-428a-abc0-a630c9a70e23
 jobs:
   database-cleanup:
     name: Clean up old database backups
-    runs-on: ubuntu-latest
-    container:
-      image: pookmish/drupal8ci:php8.3
-      options: '--network-alias drupal8ci'
-    env:
-      ACQUIA_APP_KEY: ${{secrets.ACQUIA_APP_KEY}}
-      ACQUIA_APP_SECRET: ${{secrets.ACQUIA_APP_SECRET}}
+    runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - name: Restore Cache
-        uses: actions/cache@v4
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup-project
         with:
-          path: |
-            vendor
-            docroot/core
-            docroot/libraries
-            docroot/modules/contrib
-          key: 12.x-${{ hashFiles('composer.json') }}-${{ hashFiles('composer.lock') }}
-          restore-keys: |
-            12.x-${{ hashFiles('composer.json') }}-${{ hashFiles('composer.lock') }}
-            12.x-${{ hashFiles('composer.json') }}-
-            12.x-
+          cache-key: ${{ vars.CACHE_KEY }}
       - name: Delete old database backups
         run: |
-          composer install -n &&
-          drush sws:acquia:clean-databases --app-key="$ACQUIA_APP_KEY" --app-secret="$ACQUIA_APP_SECRET"
+          for app_id in $APP_IDS; do
+            drush sws:acquia:clean-databases --app-id="$app_id" --app-key="$ACQUIA_API_KEY" --app-secret="$ACQUIA_API_SECRET"
+          done
   git-cleanup:
     name: Clean up unused git branches & tags
-    runs-on: ubuntu-latest
-    container:
-      image: pookmish/drupal8ci:php8.3
-      options: '--network-alias drupal8ci'
-    env:
-      ACQUIA_APP_KEY: ${{secrets.ACQUIA_APP_KEY}}
-      ACQUIA_APP_SECRET: ${{secrets.ACQUIA_APP_SECRET}}
+    runs-on: ubuntu-24.04
     steps:
       - name: Install SSH key
         uses: shimataro/ssh-key-action@v2
         with:
-          key: ${{ secrets.SSH_KEY }}
+          key: ${{ secrets.ACQUIA_SSH_PRIVATE_KEY }}
           name: id_rsa
           known_hosts: ${{ secrets.KNOWN_HOSTS }}
           if_key_exists: fail
-      - uses: actions/checkout@v4
-      - name: Restore Cache
-        uses: actions/cache@v4
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup-project
         with:
-          path: |
-            vendor
-            docroot/core
-            docroot/libraries
-            docroot/modules/contrib
-          key: 12.x-${{ hashFiles('composer.json') }}-${{ hashFiles('composer.lock') }}
-          restore-keys: |
-            12.x-${{ hashFiles('composer.json') }}-${{ hashFiles('composer.lock') }}
-            12.x-${{ hashFiles('composer.json') }}-
-            12.x-
+          cache-key: ${{ vars.CACHE_KEY }}
       - name: Delete unused git branches & tags
         run: |
-          ssh-keyscan -t rsa svn-45197.prod.hosting.acquia.com >> /root/.ssh/known_hosts &&
-          composer install -n &&
-          drush sws:acquia:clean-git --app-key="$ACQUIA_APP_KEY" --app-secret="$ACQUIA_APP_SECRET" -n
+          ssh-keyscan -t rsa svn-45197.prod.hosting.acquia.com >> ~/.ssh/known_hosts
+          for app_id in $APP_IDS; do
+            drush sws:acquia:clean-git --app-id="$app_id" --app-key="$ACQUIA_API_KEY" --app-secret="$ACQUIA_API_SECRET" -n
+            # Each run clones its application's repository into deploy/.
+            rm -rf deploy
+          done
