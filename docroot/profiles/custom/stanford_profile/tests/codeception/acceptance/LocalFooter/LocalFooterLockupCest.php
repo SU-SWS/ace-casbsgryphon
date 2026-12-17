@@ -10,6 +10,7 @@ require_once __DIR__ . '/../TestFilesTrait.php';
  */
 #[CodeceptionAttribute\Group('local-footer')]
 #[CodeceptionAttribute\Group('local-footer-lockup')]
+// phpcs:ignore DrupalPractice.General.ClassName.ClassPrefix
 class LocalFooterLockupCest {
 
   use TestFilesTrait;
@@ -18,9 +19,10 @@ class LocalFooterLockupCest {
    * Setup work before running tests.
    *
    * @param AcceptanceTester $I
-   *  The working class.
+   *   The working class.
    */
-  function _before(AcceptanceTester $I) {
+  // phpcs:ignore Drupal.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
+  public function _before(AcceptanceTester $I) {
     $this->prepareImage();
   }
 
@@ -30,6 +32,7 @@ class LocalFooterLockupCest {
    * @param \AcceptanceTester $I
    *   Tester.
    */
+  // phpcs:ignore Drupal.NamingConventions.ValidFunctionName.ScopeNotCamelCaps
   public function _after(AcceptanceTester $I) {
     if ($config_page = ConfigPages::load('stanford_local_footer')) {
       $config_page->delete();
@@ -44,6 +47,7 @@ class LocalFooterLockupCest {
     $I->logInWithRole('administrator');
     $I->amOnPage('/admin/config/system/local-footer');
     $I->canSeeResponseCodeIs(200);
+    $I->checkOption('Enabled');
     $I->uncheckOption('Use Default Lockup');
     $I->selectOption('Lockup Options', 'a');
     $I->checkOption('Use the logo supplied by the theme');
@@ -67,6 +71,7 @@ class LocalFooterLockupCest {
     $I->logInWithRole('administrator');
     $I->amOnPage('/admin/config/system/local-footer');
     $I->canSeeResponseCodeIs(200);
+    $I->checkOption('Enabled');
     $I->uncheckOption('Use Default Lockup');
     $I->selectOption('Lockup Options', 'b');
     $I->checkOption('Use the logo supplied by the theme');
@@ -90,6 +95,7 @@ class LocalFooterLockupCest {
     $I->logInWithRole('administrator');
     $I->amOnPage('/admin/config/system/local-footer');
     $I->canSeeResponseCodeIs(200);
+    $I->checkOption('Enabled');
     $I->uncheckOption('Use Default Lockup');
     $I->selectOption('Lockup Options', 'd');
     $I->checkOption('Use the logo supplied by the theme');
@@ -113,6 +119,7 @@ class LocalFooterLockupCest {
     $I->logInWithRole('administrator');
     $I->amOnPage('/admin/config/system/local-footer');
     $I->canSeeResponseCodeIs(200);
+    $I->checkOption('Enabled');
     $I->uncheckOption('Use Default Lockup');
     $I->selectOption('Lockup Options', 'e');
     $I->checkOption('Use the logo supplied by the theme');
@@ -137,6 +144,7 @@ class LocalFooterLockupCest {
     $I->logInWithRole('administrator');
     $I->amOnPage('/admin/config/system/local-footer');
     $I->canSeeResponseCodeIs(200);
+    $I->checkOption('Enabled');
     $I->uncheckOption('Use Default Lockup');
     $I->selectOption('Lockup Options', 'h');
     $I->checkOption('Use the logo supplied by the theme');
@@ -161,6 +169,7 @@ class LocalFooterLockupCest {
     $I->logInWithRole('administrator');
     $I->amOnPage('/admin/config/system/local-footer');
     $I->canSeeResponseCodeIs(200);
+    $I->checkOption('Enabled');
     $I->uncheckOption('Use Default Lockup');
     $I->selectOption('Lockup Options', 'i');
     $I->checkOption('Use the logo supplied by the theme');
@@ -185,6 +194,7 @@ class LocalFooterLockupCest {
     $I->logInWithRole('administrator');
     $I->amOnPage('/admin/config/system/local-footer');
     $I->canSeeResponseCodeIs(200);
+    $I->checkOption('Enabled');
     $I->uncheckOption('Use Default Lockup');
     $I->selectOption('Lockup Options', 'm');
     $I->checkOption('Use the logo supplied by the theme');
@@ -208,6 +218,7 @@ class LocalFooterLockupCest {
     $I->logInWithRole('administrator');
     $I->amOnPage('/admin/config/system/local-footer');
     $I->canSeeResponseCodeIs(200);
+    $I->checkOption('Enabled');
     $I->uncheckOption('Use Default Lockup');
     $I->selectOption('Lockup Options', 'o');
     $I->checkOption('Use the logo supplied by the theme');
@@ -230,6 +241,7 @@ class LocalFooterLockupCest {
     $I->logInWithRole('administrator');
     $I->amOnPage('/admin/config/system/local-footer');
     $I->canSeeResponseCodeIs(200);
+    $I->checkOption('Enabled');
     $I->uncheckOption('Use Default Lockup');
     $I->selectOption('Lockup Options', 'p');
     $I->checkOption('Use the logo supplied by the theme');
@@ -253,6 +265,7 @@ class LocalFooterLockupCest {
     $I->logInWithRole('administrator');
     $I->amOnPage('/admin/config/system/local-footer');
     $I->canSeeResponseCodeIs(200);
+    $I->checkOption('Enabled');
     $I->uncheckOption('Use Default Lockup');
     $I->selectOption('Lockup Options', 'r');
     $I->checkOption('Use the logo supplied by the theme');
@@ -275,6 +288,7 @@ class LocalFooterLockupCest {
     $I->logInWithRole('administrator');
     $I->amOnPage('/admin/config/system/local-footer');
     $I->canSeeResponseCodeIs(200);
+    $I->checkOption('Enabled');
     $I->uncheckOption('Use Default Lockup');
     $I->selectOption('Lockup Options', 's');
     $I->checkOption('Use the logo supplied by the theme');
@@ -299,6 +313,7 @@ class LocalFooterLockupCest {
     $I->logInWithRole('administrator');
     $I->amOnPage('/admin/config/system/local-footer');
     $I->canSeeResponseCodeIs(200);
+    $I->checkOption('Enabled');
     $I->uncheckOption('Use Default Lockup');
     $I->selectOption('Lockup Options', 't');
     $I->checkOption('Use the logo supplied by the theme');
@@ -324,6 +339,7 @@ class LocalFooterLockupCest {
     $I->logInWithRole('administrator');
     $I->amOnPage('/admin/config/system/local-footer');
     $I->canSeeResponseCodeIs(200);
+    $I->checkOption('Enabled');
     $I->uncheckOption('Use Default Lockup');
     $I->selectOption('Lockup Options', 'a');
     $I->fillField('Line 1', __FUNCTION__ . ' Site title line');
@@ -359,6 +375,7 @@ class LocalFooterLockupCest {
     $I->logInWithRole('administrator');
     $I->amOnPage('/admin/config/system/local-footer');
     $I->canSeeResponseCodeIs(200);
+    $I->checkOption('Enabled');
     $I->uncheckOption('Use Default Lockup');
     $I->selectOption('Lockup Options', 'none');
     $I->fillField('Line 1', __FUNCTION__ . ' Site title line');
@@ -375,7 +392,7 @@ class LocalFooterLockupCest {
       $I->click('Remove');
     }
 
-    // For CircleCI
+    // For CircleCI.
     $I->attachFile('input[name="files[su_local_foot_loc_img_0]"]', $this->logoPath);
     $I->click('Upload');
 
