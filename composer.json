@@ -71,6 +71,7 @@
         "drupal/acquia_purge": "^1.1",
         "drupal/core-composer-scaffold": "^11.4",
         "drupal/core-recommended": "^11.4",
+        "drupal/redirect": "1.13.0",
         "drupal/ui_patterns_ds": "^1.0@alpha",
         "drush/drush": "^13",
         "su-sws/sws-drush-commands": "1.x-dev",
