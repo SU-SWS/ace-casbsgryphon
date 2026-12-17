@@ -3,21 +3,29 @@
 # Applied via `--env=ci`, which the `drush codeception` command adds
 # automatically when the CI environment variable is set.
 #
-# The CI job runs inside the drupal8ci container, alongside a `selenium`
-# service container (see .github/workflows/tests.yml). Two consequences for the
-# functional suite's WebDriver:
+# The Tests workflow (.github/workflows/tests.yml) runs on the GitHub runner,
+# with Selenium in a service container. .github/actions/setup-project points
+# the `selenium` host name at the runner, where the service publishes port
+# 4444, and the Selenium container maps `drupal8ci` to the runner, where Apache
+# serves the site. So for the functional suite's WebDriver:
 #
-#   host: the Selenium server is reachable by its service hostname (`selenium`),
-#     not on 127.0.0.1.
-#   url:  Chrome runs inside the selenium container, so it must load the site by
-#     the job container's network alias (`drupal8ci`) rather than `localhost`,
-#     which from Chrome's perspective would be the selenium container itself.
+#   host: the Selenium server, at `selenium`.
+#   url:  Chrome runs inside the Selenium container, so it loads the site by
+#     `drupal8ci` rather than `localhost`, which from Chrome's point of view
+#     would be the Selenium container itself.
 #
 # WebDriver is only enabled in the functional suite (the acceptance suite uses
-# PhpBrowser from within the Apache container), so these overrides do not affect
-# acceptance.
+# PhpBrowser), so these overrides don't affect acceptance.
 modules:
   config:
     WebDriver:
       host: selenium
+      port: 4444
       url: 'http://drupal8ci/'
+      capabilities:
+        goog:chromeOptions:
+          # The site is served over plain http, so Chrome would not treat it as
+          # a secure context and APIs such as crypto.subtle would be missing
+          # (Editoria11y needs it). Real sites use https.
+          args:
+            - '--unsafely-treat-insecure-origin-as-secure=http://drupal8ci'
