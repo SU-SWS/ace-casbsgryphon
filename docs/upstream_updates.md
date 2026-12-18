@@ -3,7 +3,8 @@
 How to pull [stanford_profile](https://github.com/SU-SWS/stanford_profile)
 upstream releases into CASBS Gryphon. The profile is a **git subtree** at
 `docroot/profiles/custom/stanford_profile`, carrying some CASBS changes. This
-runbook reflects the 12.2.4 to 13.0.12 upgrade (SWSDEVOPS-347).
+runbook was written for the 12.2.4 to 13.0.12 upgrade (SWSDEVOPS-347) and
+was last used for 13.2.1 (#103, 2026-12-17).
 
 - [1. Prerequisites](#1-prerequisites)
 - [2. Pick the target release](#2-pick-the-target-release)
@@ -28,10 +29,10 @@ runbook reflects the 12.2.4 to 13.0.12 upgrade (SWSDEVOPS-347).
   `gh api` work, and every command below uses them.
 - A local DB that matches prod (`lando composer run-script --timeout=0 sync-casbs`
   overwrites your local DB and files from **prod**, so be sure before you run it).
-- A feature branch off `12.x`:
+- A feature branch off `13.x`:
 
   ```bash
-  git checkout 12.x && git pull origin 12.x
+  git checkout 13.x && git pull origin 13.x
   git checkout -b SWSDEVOPS-XXX   # or upstream-update/<tag>
   ```
 
@@ -330,7 +331,8 @@ lando composer audit
   notices in the `updb` output.
 
   Delete that one file after the first successful prod deploy of 13.x
-  (SWSDEVOPS-347).
+  (SWSDEVOPS-347). That deploy has happened, so it's now safe to remove (see
+  [known issues](known_issues.md#delete-upgradeworkaroundcommandsphp)).
 
 ## 7. Review checklist
 
@@ -378,12 +380,12 @@ render, and imports run.
 
 ## 9. PR and merge policy
 
-- Open the PR against `12.x`, linking the Jira ticket, old and new profile
+- Open the PR against `13.x`, linking the Jira ticket, old and new profile
   tag, cardinalsites tag, and any manual post-deploy steps.
 - **A PR that contains a subtree squash commit (`git-subtree-split:` trailer)
   must be merged with a merge commit, never squash-merged or rebased.**
   Squashing deletes the subtree metadata and breaks the next pull.
-- After the merge, check on `12.x` that
+- After the merge, check on `13.x` that
   `git log -1 --grep=git-subtree-dir:` shows the `NEW` split sha.
 
 ## 10. Troubleshooting
