@@ -3,7 +3,7 @@
 The CASBS website. Based on the SWS ace-gryphon stack, customized for CASBS, and
 hosted on Acquia Cloud.
 
-- Default and development branch: `12.x`
+- Default and development branch: `13.x` (releases are tagged `7.x.y`)
 - Drupal 11, PHP 8.4, Drush 13, MySQL 8.0
 - Install profile: [stanford_profile](https://github.com/SU-SWS/stanford_profile),
   kept as a git subtree in `docroot/profiles/custom/stanford_profile`
@@ -222,8 +222,14 @@ They are leftovers from the old BLT setup and aren't used.
 
 ## More documentation
 
+- [Branches, releases and deployment](docs/deployment.md): environments, what
+  CI does, and how a merge reaches production
 - [Upstream (stanford_profile) updates](docs/upstream_updates.md)
-- [CHANGELOG](CHANGELOG.md)
+- [Known issues and gotchas](docs/known_issues.md): the config split
+  data-loss risk, the JSON:API / FileMaker sync, version pins
+- [CHANGELOG](CHANGELOG.md) (historical; current release notes are in
+  [GitHub releases](https://github.com/SU-SWS/ace-casbsgryphon/releases))
+- Work is tracked on the CAS board in SWS Jira
 - SWS developer guide: https://sws-devguide.stanford.edu/
 - Decanter style guide: https://decanter.stanford.edu/
 - Stanford identity guide: https://identity.stanford.edu/
